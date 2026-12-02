@@ -137,7 +137,7 @@ extension ABCDumper {
         var line = "Grace notes"
 
         line += spacer()
-        line += format(graceNotes.notes.count, "note")
+        line += format(graceNotes.elements.count, "element")
 
         if graceNotes.isSlashed {
             line += spacer()
@@ -146,8 +146,14 @@ extension ABCDumper {
 
         emit(indent, line)
 
-        for note in graceNotes.notes {
-            emit(indent + 2, _format(note))
+        for element in graceNotes.elements {
+            switch element {
+            case let .chord(chord):
+                _dump(indent + 2, chord)
+
+            case let .note(note):
+                emit(indent + 2, _format(note))
+            }
         }
     }
 

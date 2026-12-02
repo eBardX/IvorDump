@@ -1,5 +1,5 @@
 {
-  "originHash" : "4514b3905951055a8c7227fb146f2c472d397e3945448a51cc576bc455c3516e",
+  "originHash" : "24ff3a6525bcffc6cc4ce6eadba00d8be565133cc8f227a7e3e9beb6c412e6c9",
   "pins" : [
     {
       "identity" : "bigint",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/eBardX/IvorABC.git",
       "state" : {
-        "revision" : "1a74f2a83d8ebf18654e0c239a58f58b4e00d379",
-        "version" : "0.1.2"
+        "revision" : "0dcbbd428437f7193240f23c064d8e14373d05c3",
+        "version" : "0.2.0"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/eBardX/IvorMXL.git",
       "state" : {
-        "revision" : "ce6aea1b9c8d297764d300e3832bac0c6549fae6",
-        "version" : "0.3.0"
+        "revision" : "7969575ae48643e814215ea2a9dd8d7f8c9684f8",
+        "version" : "0.4.1"
       }
     },
     {
@@ -141,8 +141,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/weichsel/ZIPFoundation.git",
       "state" : {
-        "revision" : "22787ffb59de99e5dc1fbfe80b19c97a904ad48d",
-        "version" : "0.9.20"
+        "revision" : "e7048f0569f0ba37df26f8357f560b9d25e9a284",
+        "version" : "0.9.21"
       }
     }
   ],

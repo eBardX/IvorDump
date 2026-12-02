@@ -104,10 +104,12 @@ extension MXLDumper {
         case let .ornaments(ornaments):
             emit(indent, "Ornaments")
 
-            dump(indent + 2, ornaments.content)
+            for entry in ornaments.entries {
+                dump(indent + 2, entry.content)
 
-            for mark in ornaments.accidentalMark {
-                emit(indent + 2, format(mark))
+                for mark in entry.accidentalMarks {
+                    emit(indent + 4, format(mark))
+                }
             }
 
         case let .otherNotation(other):
