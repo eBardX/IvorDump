@@ -150,7 +150,7 @@ extension MXLDumper {
         case .percussion:
             "Percussion"
 
-        case .tAB:
+        case .tab:
             "TAB"
         }
     }

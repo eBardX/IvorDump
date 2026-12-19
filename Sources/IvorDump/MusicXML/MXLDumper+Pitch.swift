@@ -174,10 +174,10 @@ extension MXLDumper {
             "Natural-down"
 
         case .naturalFlat:
-            "Natural-sharp"
+            "Natural-flat"
 
         case .naturalSharp:
-            "♮♯"
+            "Natural-sharp"
 
         case .naturalUp:
             "Natural-up"

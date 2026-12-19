@@ -1,5 +1,5 @@
 {
-  "originHash" : "24ff3a6525bcffc6cc4ce6eadba00d8be565133cc8f227a7e3e9beb6c412e6c9",
+  "originHash" : "4855c0808e95936e88984b31ee4a3a7618c5dfacf331cee416eb39da1af8ce71",
   "pins" : [
     {
       "identity" : "bigint",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/eBardX/IvorABC.git",
       "state" : {
-        "revision" : "0dcbbd428437f7193240f23c064d8e14373d05c3",
-        "version" : "0.2.0"
+        "revision" : "62855147995d04f7ce501c0b0a6b8a46e0a4a949",
+        "version" : "0.2.1"
       }
     },
     {
@@ -42,7 +42,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/eBardX/IvorMIDI.git",
       "state" : {
-        "revision" : "cabb680c45d73ecdfc9d6c14f1342a7aa4f130a0",
+        "revision" : "beeeea4180d488f0e0574fbe4549d86c4589af4f",
         "version" : "0.6.0"
       }
     },
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/eBardX/IvorMXL.git",
       "state" : {
-        "revision" : "7969575ae48643e814215ea2a9dd8d7f8c9684f8",
-        "version" : "0.4.1"
+        "revision" : "9b306d4f1e3a63f4732e895138169a892a67c8a2",
+        "version" : "0.5.0"
       }
     },
     {
@@ -132,8 +132,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/eBardX/XestiXML.git",
       "state" : {
-        "revision" : "926bf94eefd0bb0499bb8c5ff08828b56711073b",
-        "version" : "5.0.1"
+        "revision" : "73ab5ce52b6ab9268aa869988cf12a21abb9c783",
+        "version" : "5.0.2"
       }
     },
     {
